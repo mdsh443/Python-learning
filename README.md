@@ -47,4 +47,8 @@ If you want to write or understand a while loop easily, always look for these th
 - The Condition: The rule that decides whether the loop keeps running or stops (e.g., router <= 3). 
 - The Updater: A line inside the loop that changes your variable so the condition eventually 
                becomes False (e.g., router += 1 or router -= 1). Without this, you get an infinite loop
-               that runs forever and can freeze your program!   
+               that runs forever and can freeze your program!
+
+
+
+
